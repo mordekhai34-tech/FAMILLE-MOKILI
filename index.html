@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FAMILLE MOKILI BANGALA</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>FAMILLE MOKILI BANGALA</h1>
+
+    <p>GESTION DES PAIEMENTS DES MEMBRES</p>
+
+</header>
+
+<div class="container">
+
+    <div class="formulaire">
+
+        <h2>Enregistrer un Paiement</h2>
+
+        <input type="text"
+               id="nom"
+               placeholder="Nom du membre">
+
+        <select id="mois">
+
+            <option>Janvier</option>
+            <option>Février</option>
+            <option>Mars</option>
+            <option>Avril</option>
+            <option>Mai</option>
+            <option>Juin</option>
+            <option>Juillet</option>
+            <option>Août</option>
+            <option>Septembre</option>
+            <option>Octobre</option>
+            <option>Novembre</option>
+            <option>Décembre</option>
+
+        </select>
+
+        <input
+        type="number"
+        id="montantTotal"
+        placeholder="Montant à payer">
+
+        <input
+        type="number"
+        id="montantPaye"
+        placeholder="Montant payé">
+
+        <select id="devise">
+
+            <option value="$">
+                Dollar Américain (USD)
+            </option>
+
+            <option value="FC">
+                Franc Congolais (CDF)
+            </option>
+
+        </select>
+
+        <button onclick="ajouter()">
+            Enregistrer
+        </button>
+
+    </div>
+
+    <div class="liste">
+
+        <h2>Liste des Paiements</h2>
+
+        <input
+        type="text"
+        id="recherche"
+        placeholder="Rechercher un membre..."
+        onkeyup="chercher()">
+
+        <table id="table">
+
+            <thead>
+
+            <tr>
+
+                <th>N°</th>
+
+                <th>Nom</th>
+
+                <th>Mois</th>
+
+                <th>Montant</th>
+
+                <th>Payé</th>
+
+                <th>Reste</th>
+
+                <th>Devise</th>
+
+                <th>Statut</th>
+
+                <th>Action</th>
+
+            </tr>
+
+            </thead>
+
+            <tbody>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<footer>
+
+    © 2026 - FAMILLE MOKILI BANGALA <br>
+
+    Système de Gestion des Paiements
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
